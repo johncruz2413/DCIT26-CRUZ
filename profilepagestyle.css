@@ -159,6 +159,63 @@ html {
     border: 1px solid #444;
 }
 
+.portfolio-img.document-img {
+    object-fit: contain;
+    background-color: #101010;
+}
+
+.project-section {
+    max-width: 1100px;
+    margin: 60px auto 0;
+    padding: 0 20px;
+}
+
+.project-section h2 {
+    margin-bottom: 10px;
+}
+
+.project-description {
+    color: #b8b8b8;
+    margin: 0 auto 18px;
+    font-family: Arial, sans-serif;
+}
+
+.repository-link {
+    display: inline-block;
+    color: #ffffff;
+    background: #242424;
+    border: 1px solid #555;
+    border-radius: 8px;
+    padding: 11px 16px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.repository-link:hover {
+    background-color: #383838;
+    transform: translateY(-2px);
+}
+
+.project-gallery {
+    max-width: 1100px;
+    margin-top: 28px;
+}
+
+@media (max-width: 600px) {
+    .Portfolios {
+        padding: 0 10px;
+    }
+
+    .Portfolios h1 {
+        font-size: 1.7rem;
+    }
+
+    .portfolio-card {
+        width: min(300px, calc(100vw - 72px));
+    }
+}
+
 .portfolio-title {
     color: #ffffff;
     font-size: 1.2rem;
